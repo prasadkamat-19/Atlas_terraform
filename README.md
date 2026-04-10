@@ -1,6 +1,6 @@
-# Atlas VPC Lab
+# Atlas
 
-`Atlas VPC Lab` is a beginner-friendly AWS Terraform project that provisions a simple VPC environment with a public subnet, internet gateway, route table, security group, Elastic IP, and an Ubuntu EC2 web server.
+`Atlas` is a beginner-friendly AWS Terraform project that provisions a simple VPC environment with a public subnet, internet gateway, route table, security group, Elastic IP, and an Ubuntu EC2 web server.
 
 This project started as a hands-on way to learn how Terraform works in the real world. Instead of only reading about infrastructure as code, I used this setup to understand how individual AWS resources connect together and how Terraform tracks those relationships through configuration, planning, and apply steps.
 
@@ -16,7 +16,7 @@ This project started as a hands-on way to learn how Terraform works in the real 
 
 ## Why I Built It
 
-I wanted a project that would help me move beyond Terraform syntax and actually understand infrastructure design. Building this VPC lab helped me learn:
+I wanted a project that would help me move beyond Terraform syntax and actually understand infrastructure design. Building Atlas helped me learn:
 
 - How to define AWS resources declaratively
 - How Terraform handles dependencies between resources
